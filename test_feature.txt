@@ -1,0 +1,3 @@
+Welcome to Claude Code!
+This is a demo file for the interactive tour.
+Line 3: You can ask me to modify files easily.
